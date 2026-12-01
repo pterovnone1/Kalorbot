@@ -1,0 +1,8 @@
+{
+  "name": "botdeck-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bảng điều khiển web cho Discord bot (đăng nhập thủ công + Discord OAuth)",
+  "engines": { "node": ">=18" },
+  "scripts": { "dev": "node dev.js", "test": "node test/smoke.js" }
+}

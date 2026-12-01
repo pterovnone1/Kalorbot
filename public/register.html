@@ -1,0 +1,28 @@
+<!doctype html><html lang="vi"><head><title>Tạo tài khoản — BotDeck</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23ffb43c%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2718%27 font-family=%27monospace%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%232a1c00%27%3E%26gt;%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/app.css"></head><body>
+<div class="auth">
+  <aside class="auth-side">
+    <a class="logo" href="/"><i>&gt;</i><span class="site-name">BotDeck</span></a>
+    <div><h1>Gõ lệnh hay bấm nút, bot đều hiểu.</h1><p class="mute" style="margin-top:14px;max-width:40ch">Mỗi lệnh setup của bot có một công tắc tương ứng trên web.</p></div>
+    <div class="pair" aria-label="Mỗi lệnh trong chat có một công tắc tương ứng trên web">
+  <div class="pair-row"><div><code>&gt;antinuke on</code><span>Chống phá server</span></div><label class="sw"><input type="checkbox" checked aria-label="Anti-nuke"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;antiscam on</code><span>Chặn tin nhắn lừa đảo</span></div><label class="sw"><input type="checkbox" checked aria-label="Anti-scam"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;antilink off</code><span>Chặn link lạ</span></div><label class="sw"><input type="checkbox" aria-label="Anti-link"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;setupticket</code><span>Panel hỗ trợ ticket</span></div><label class="sw"><input type="checkbox" checked aria-label="Ticket"><b></b></label></div>
+</div>
+  </aside>
+  <main class="auth-main"><div class="auth-card">
+    <h2>Tạo tài khoản</h2><p class="sub">Chỉ mất một phút để bắt đầu quản lý bot.</p>
+    <div id="err" class="alert error hidden" role="alert"></div>
+    <a id="dbtn" class="btn discord block disabled" href="/api/auth/discord?mode=login" aria-disabled="true">Đăng ký bằng Discord</a>
+    <div id="dhint" class="hint hidden" style="margin-top:8px">Admin chưa bật đăng nhập Discord. Hãy dùng tên đăng nhập và mật khẩu.</div>
+    <div class="or">hoặc dùng tên đăng nhập</div>
+    <form id="f" novalidate><div id="first" class="alert info hidden">Bạn là người đăng ký đầu tiên nên tài khoản này sẽ trở thành <b>Admin</b> của hệ thống.</div>
+    <div class="field"><label for="u">Tên đăng nhập</label><input id="u" type="text" autocomplete="username" minlength="3" maxlength="32" required><div class="hint">3–32 ký tự: chữ, số, dấu chấm, gạch dưới, gạch ngang.</div></div>
+    <div class="field"><label for="p">Mật khẩu</label><input id="p" type="password" autocomplete="new-password" minlength="8" required><div class="hint">Tối thiểu 8 ký tự.</div></div>
+    <div class="field"><label for="p2">Nhập lại mật khẩu</label><input id="p2" type="password" autocomplete="new-password" required></div><button class="btn primary block" id="go" type="submit">Tạo tài khoản</button></form>
+    <p class="auth-foot">Đã có tài khoản? <a href="/login">Đăng nhập</a></p>
+  </div></main>
+</div>
+<script src="/js/app.js"></script>
+<script src="/js/auth.js"></script>
+</body></html>

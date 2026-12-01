@@ -1,0 +1,26 @@
+<!doctype html><html lang="vi"><head><title>BotDeck — Quản lý bot Discord trên web</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23ffb43c%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2718%27 font-family=%27monospace%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%232a1c00%27%3E%26gt;%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/app.css"></head><body>
+<header class="top"><a class="logo" href="/"><i>&gt;</i><span class="site-name">BotDeck</span></a>
+<nav><a class="btn small" href="/login">Đăng nhập</a><a class="btn small primary" href="/register">Đăng ký</a></nav></header>
+<main>
+<section class="hero">
+  <div>
+    <h1>Mọi lệnh setup của bot, giờ là một công tắc.</h1>
+    <p class="lead">Thêm bot vào server, bật anti-nuke, dựng panel ticket, chọn kênh chào mừng — làm hết trên web, không cần nhớ cú pháp lệnh.</p>
+    <div class="cta"><a class="btn primary" href="/register">Bắt đầu miễn phí</a><a class="btn" href="/login">Tôi đã có tài khoản</a></div>
+  </div>
+  <div class="pair" aria-label="Mỗi lệnh trong chat có một công tắc tương ứng trên web">
+  <div class="pair-row"><div><code>&gt;antinuke on</code><span>Chống phá server</span></div><label class="sw"><input type="checkbox" checked aria-label="Anti-nuke"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;antiscam on</code><span>Chặn tin nhắn lừa đảo</span></div><label class="sw"><input type="checkbox" checked aria-label="Anti-scam"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;antilink off</code><span>Chặn link lạ</span></div><label class="sw"><input type="checkbox" aria-label="Anti-link"><b></b></label></div>
+  <div class="pair-row"><div><code>&gt;setupticket</code><span>Panel hỗ trợ ticket</span></div><label class="sw"><input type="checkbox" checked aria-label="Ticket"><b></b></label></div>
+</div>
+</section>
+<section class="features">
+  <div><h3>Thêm bot trong một lần bấm</h3><p>Đăng nhập bằng Discord, chọn server bạn quản lý rồi mời bot vào. Danh sách tự cập nhật khi bot đã vào.</p></div>
+  <div><h3>Cấu hình đồng bộ với lệnh</h3><p>Đổi trên web hay gõ <span class="mono">&gt;setupchat</span> trong Discord đều ra cùng một kết quả.</p></div>
+  <div><h3>Gửi panel ngay từ web</h3><p>Soạn tiêu đề, nội dung, chọn kênh và gửi panel ticket hoặc thông báo thẳng vào server.</p></div>
+</section>
+</main>
+<script src="/js/app.js"></script>
+<script>api('/public').then(function(p){document.querySelectorAll('.site-name').forEach(function(e){e.textContent=p.siteName});document.title=document.title.replace('BotDeck',p.siteName)}).catch(function(){})</script>
+</body></html>
